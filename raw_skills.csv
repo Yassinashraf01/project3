@@ -1,0 +1,21 @@
+job_role,skills
+Data Scientist,Python SQL Machine_Learning Data_Analysis Statistics Pandas NumPy Visualization TensorFlow Scikit_Learn
+Machine Learning Engineer,Python TensorFlow PyTorch Deep_Learning Neural_Networks Scikit_Learn MLOps Kubernetes Docker
+Backend Developer,Java Python SQL REST_APIs Node_JS Docker PostgreSQL Microservices Git Algorithms
+Frontend Developer,JavaScript React HTML CSS TypeScript Node_JS Git UI_Design Webpack Accessibility
+Full Stack Developer,JavaScript Python React Node_JS SQL HTML CSS Docker Git REST_APIs
+DevOps Engineer,AWS Docker Kubernetes CI_CD Linux Automation Bash Terraform Monitoring Git
+Cloud Architect,AWS Azure Google_Cloud Kubernetes Terraform Cloud Networking Security DevOps Automation
+Data Engineer,Python SQL Spark Hadoop Airflow ETL Data_Pipelines PostgreSQL Kafka Cloud
+Cybersecurity Analyst,Networking Security Penetration_Testing Linux Cryptography Python Firewalls Risk_Management Compliance
+Mobile Developer,Java Kotlin Swift React_Native Flutter Android iOS APIs Git UI_Design
+AI Research Scientist,Python TensorFlow PyTorch Deep_Learning Mathematics Statistics Research NLP Computer_Vision
+NLP Engineer,Python NLP TensorFlow Transformers BERT Hugging_Face Text_Processing Linguistics Machine_Learning
+Computer Vision Engineer,Python OpenCV TensorFlow PyTorch Deep_Learning Image_Processing Neural_Networks
+Blockchain Developer,Solidity Ethereum JavaScript Web3 Smart_Contracts Cryptography Node_JS Python
+Database Administrator,SQL PostgreSQL MySQL Oracle MongoDB Performance_Tuning Backup Security Linux
+Site Reliability Engineer,Python Linux AWS Docker Kubernetes Automation Monitoring Incident_Response CI_CD
+Systems Programmer,C C++ Linux Assembly Embedded_Systems OS_Development Memory_Management Algorithms
+Automation Engineer,Python Selenium Testing CI_CD Jenkins Bash Scripting Docker QA
+Game Developer,C++ Unity Python OpenGL Game_Design Physics_Engine 3D_Modeling Algorithms
+Embedded Systems Engineer,C C++ Arduino Raspberry_Pi RTOS Hardware_Interfacing Sensors Microcontrollers
